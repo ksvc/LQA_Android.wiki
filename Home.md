@@ -1,5 +1,7 @@
 # 直播问答API接口
 所有对外的API接口都在LQAClient类中。在使用前，请先查看接入事项。
+## 流程图
+![流程图](https://raw.githubusercontent.com/wiki/ksvc/LQA_iOS/images/sdk_design.png)
 ## 创建LQAClient对象
 在创建LQAClient 对象时，需要用到LQAConfig，注意，此时必须设置好LQAConfig中的参数。负责会出现RuntimeException异常。
 
